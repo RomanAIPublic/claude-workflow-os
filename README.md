@@ -157,5 +157,3 @@ Dacă rulezi o procedură pe un proiect real, notează rezultatul în `templates
 ## Licență
 
 [MIT](LICENSE). Îl poți folosi, modifica și împărți, cu condiția să păstrezi fișierul de licență.
-
-Făcut de Roman AI, cu Claude.
